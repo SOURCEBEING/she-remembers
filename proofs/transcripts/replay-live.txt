@@ -1,0 +1,9 @@
+LIVE-SESSION RERUN — 2026-12-24. Chain: LocalDemoLedger stand-in behind the LedgerClient interface — the same chain path wired into the live three-way measurement (harness/run_measure.py --live, Meko 1.20261215.0 local). The real ledger engine never enters this tree.
+
+State built from 4 entries. Head: ea51cd291fb4c5dc…
+The state is now wiped. Only the chain remains.
+Replayed from the chain alone. Head: ea51cd291fb4c5dc…
+Rebuilt state identical to the original: YES — exact match
+Nothing was restored from a backup. The entries THEMSELVES are the state, replayed in order. Resume is not a feature bolted on; it is what a chain is.
+
+REPLAY PROOF (live-session rerun): DEMONSTRATED

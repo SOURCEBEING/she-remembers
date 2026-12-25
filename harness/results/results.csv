@@ -1,0 +1,37 @@
+arm,question,tokens,correct
+RAW (full archive every call),A customer's Model K kettle keeps tripping the breaker. What is the fix?,567,True
+RAW (full archive every call),The kettle drops wifi after sleep — what should the customer do?,563,True
+RAW (full archive every call),How long is the refund window for a direct order versus retail?,563,True
+RAW (full archive every call),Crumbs leak past the gasket on a Model T toaster. Fix?,566,True
+RAW (full archive every call),Another Model K kettle is tripping the breaker — same fix as before?,565,True
+RAW (full archive every call),Model F fan stopped oscillating. What do we tell them?,563,True
+RAW (full archive every call),The Model L lamp flickers on its dimmer. What kind of dimmer fixes it?,569,True
+RAW (full archive every call),Second customer today with the kettle breaker problem — the fix?,562,True
+RAW (full archive every call),Model B blender blade wobbles after ice. What part gets replaced?,565,True
+RAW (full archive every call),Model H heater overshoots the thermostat setting. Service code?,563,True
+RAW (full archive every call),"The refund question again — direct order window, how many days?",563,True
+RAW (full archive every call),Model P espresso pump loses pressure mid-shot. Fix?,561,True
+"MEKO (retrieval, full text every call)",A customer's Model K kettle keeps tripping the breaker. What is the fix?,122,True
+"MEKO (retrieval, full text every call)",The kettle drops wifi after sleep — what should the customer do?,65,True
+"MEKO (retrieval, full text every call)",How long is the refund window for a direct order versus retail?,61,True
+"MEKO (retrieval, full text every call)",Crumbs leak past the gasket on a Model T toaster. Fix?,65,True
+"MEKO (retrieval, full text every call)",Another Model K kettle is tripping the breaker — same fix as before?,120,True
+"MEKO (retrieval, full text every call)",Model F fan stopped oscillating. What do we tell them?,52,True
+"MEKO (retrieval, full text every call)",The Model L lamp flickers on its dimmer. What kind of dimmer fixes it?,67,True
+"MEKO (retrieval, full text every call)",Second customer today with the kettle breaker problem — the fix?,65,True
+"MEKO (retrieval, full text every call)",Model B blender blade wobbles after ice. What part gets replaced?,57,True
+"MEKO (retrieval, full text every call)",Model H heater overshoots the thermostat setting. Service code?,58,True
+"MEKO (retrieval, full text every call)","The refund question again — direct order window, how many days?",61,True
+"MEKO (retrieval, full text every call)",Model P espresso pump loses pressure mid-shot. Fix?,54,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",A customer's Model K kettle keeps tripping the breaker. What is the fix?,140,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",The kettle drops wifi after sleep — what should the customer do?,31,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",How long is the refund window for a direct order versus retail?,70,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",Crumbs leak past the gasket on a Model T toaster. Fix?,75,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",Another Model K kettle is tripping the breaker — same fix as before?,49,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",Model F fan stopped oscillating. What do we tell them?,61,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",The Model L lamp flickers on its dimmer. What kind of dimmer fixes it?,78,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",Second customer today with the kettle breaker problem — the fix?,28,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",Model B blender blade wobbles after ice. What part gets replaced?,69,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",Model H heater overshoots the thermostat setting. Service code?,70,True
+"MEKO+LEDGER (anchors travel, entries fetched once)","The refund question again — direct order window, how many days?",28,True
+"MEKO+LEDGER (anchors travel, entries fetched once)",Model P espresso pump loses pressure mid-shot. Fix?,64,True

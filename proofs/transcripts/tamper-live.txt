@@ -1,0 +1,8 @@
+LIVE-SESSION RERUN — 2026-12-24. Chain: LocalDemoLedger stand-in behind the LedgerClient interface — the same chain path wired into the live three-way measurement (harness/run_measure.py --live, Meko 1.20261215.0 local). The real ledger engine never enters this tree.
+
+Chain built: 4 entries. Verify: PASS
+An attacker quietly rewrites history: entry #1 ('case-1042') is altered in place — the fix now reads 'hold power 2 seconds'.
+Verify again: FAIL — first broken link at entry #1.
+The chain does not say 'something is wrong somewhere.' It says WHERE. That is the whole demonstration.
+
+TAMPER PROOF (live-session rerun): DEMONSTRATED

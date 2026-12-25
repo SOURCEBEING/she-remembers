@@ -1,0 +1,7 @@
+Sealed state built from 4 entries. Head: 92098bcdd5812ab7…
+The state is wiped. Only the sealed chain file remains — and no key is used for what happens next.
+Replayed from the sealed chain alone. Head: 92098bcdd5812ab7…
+Rebuilt state identical to the original: YES — exact match
+Resume is not a restore from backup. The sealed entries THEMSELVES are the state, replayed in order, contents shut.
+
+REPLAY PROOF (ENCRYPTED RUN): DEMONSTRATED — real house ledger service, sealed chain replayed to the identical head; contents never shown.

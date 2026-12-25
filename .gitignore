@@ -1,0 +1,6 @@
+# Internal submission working papers — never part of the public repo.
+submission/
+
+__pycache__/
+*.pyc
+.venv/

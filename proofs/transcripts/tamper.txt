@@ -1,0 +1,6 @@
+Chain built: 4 entries. Verify: PASS
+An attacker quietly rewrites history: entry #1 ('case-1042') is altered in place — the fix now reads 'hold power 2 seconds'.
+Verify again: FAIL — first broken link at entry #1.
+The chain does not say 'something is wrong somewhere.' It says WHERE. That is the whole demonstration.
+
+TAMPER PROOF: DEMONSTRATED (LocalDemoLedger stand-in — rerun against the live ledger service at demo time; same script, same check).

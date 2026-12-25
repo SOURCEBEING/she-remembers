@@ -1,0 +1,291 @@
+{
+  "mode": "LIVE \u2014 real house ledger service, encrypted mode",
+  "tokenizer": "tiktoken cl100k_base",
+  "anchor_list_tokens_once_per_session": 224,
+  "summary": {
+    "RAW (full archive every call)": {
+      "total_tokens": 6770,
+      "correct": 12,
+      "questions": 12
+    },
+    "MEKO (retrieval, full text every call)": {
+      "total_tokens": 847,
+      "correct": 12,
+      "questions": 12
+    },
+    "MEKO+LEDGER (anchors travel, entries fetched once)": {
+      "total_tokens": 763,
+      "correct": 12,
+      "questions": 12
+    }
+  },
+  "ledger_total_incl_anchor_list": 987,
+  "quality_gate": {
+    "rule": "ledger-arm quality must be >= RAW baseline quality",
+    "ledger_correct": 12,
+    "raw_correct": 12,
+    "gate_pass": true,
+    "win_counts": true,
+    "token_reduction_vs_raw_pct": 85.42
+  },
+  "rows": {
+    "RAW (full archive every call)": [
+      {
+        "question": "A customer's Model K kettle keeps tripping the breaker. What is the fix?",
+        "key": "breaker",
+        "tokens": 567,
+        "correct": true,
+        "answer": "replace the base fuse with the 13A ceramic fuse, part F-13C, and log the batch number"
+      },
+      {
+        "question": "The kettle drops wifi after sleep \u2014 what should the customer do?",
+        "key": "wifi",
+        "tokens": 563,
+        "correct": true,
+        "answer": "hold the power button 8 seconds to force a radio reset; permanent fix ships in firmware 2"
+      },
+      {
+        "question": "How long is the refund window for a direct order versus retail?",
+        "key": "refund",
+        "tokens": 563,
+        "correct": true,
+        "answer": "apply the channel window from the order date \u2014 45 days for direct orders, 30 days for retail partners; past-window refunds need a manager trace, no exceptions"
+      },
+      {
+        "question": "Crumbs leak past the gasket on a Model T toaster. Fix?",
+        "key": "gasket",
+        "tokens": 566,
+        "correct": true,
+        "answer": "fit the silicone gasket G-T2 along the tray rail and reseat the tray until it clicks twice"
+      },
+      {
+        "question": "Another Model K kettle is tripping the breaker \u2014 same fix as before?",
+        "key": "breaker",
+        "tokens": 565,
+        "correct": true,
+        "answer": "replace the base fuse with the 13A ceramic fuse, part F-13C, and log the batch number"
+      },
+      {
+        "question": "Model F fan stopped oscillating. What do we tell them?",
+        "key": "oscillation",
+        "tokens": 563,
+        "correct": true,
+        "answer": "tighten the clutch knob one quarter turn clockwise and clear dust from the neck gear"
+      },
+      {
+        "question": "The Model L lamp flickers on its dimmer. What kind of dimmer fixes it?",
+        "key": "dimmer",
+        "tokens": 569,
+        "correct": true,
+        "answer": "use a trailing-edge dimmer rated 60W or above; leading-edge dimmers cause the flicker"
+      },
+      {
+        "question": "Second customer today with the kettle breaker problem \u2014 the fix?",
+        "key": "breaker",
+        "tokens": 562,
+        "correct": true,
+        "answer": "replace the base fuse with the 13A ceramic fuse, part F-13C, and log the batch number"
+      },
+      {
+        "question": "Model B blender blade wobbles after ice. What part gets replaced?",
+        "key": "blade",
+        "tokens": 565,
+        "correct": true,
+        "answer": "replace the drive socket DS-B7 and check the jar base for hairline cracks before reuse"
+      },
+      {
+        "question": "Model H heater overshoots the thermostat setting. Service code?",
+        "key": "thermostat",
+        "tokens": 563,
+        "correct": true,
+        "answer": "recalibrate the thermostat offset to minus 4 in the service menu, code 4417"
+      },
+      {
+        "question": "The refund question again \u2014 direct order window, how many days?",
+        "key": "refund",
+        "tokens": 563,
+        "correct": true,
+        "answer": "apply the channel window from the order date \u2014 45 days for direct orders, 30 days for retail partners; past-window refunds need a manager trace, no exceptions"
+      },
+      {
+        "question": "Model P espresso pump loses pressure mid-shot. Fix?",
+        "key": "pump",
+        "tokens": 561,
+        "correct": true,
+        "answer": "descale the pump line with the citric solution, two cycles, then replace the inlet filter PF-2"
+      }
+    ],
+    "MEKO (retrieval, full text every call)": [
+      {
+        "question": "A customer's Model K kettle keeps tripping the breaker. What is the fix?",
+        "key": "breaker",
+        "tokens": 122,
+        "correct": true,
+        "answer": "replace the base fuse with the 13A ceramic fuse, part F-13C, and log the batch number"
+      },
+      {
+        "question": "The kettle drops wifi after sleep \u2014 what should the customer do?",
+        "key": "wifi",
+        "tokens": 65,
+        "correct": true,
+        "answer": "hold the power button 8 seconds to force a radio reset; permanent fix ships in firmware 2"
+      },
+      {
+        "question": "How long is the refund window for a direct order versus retail?",
+        "key": "refund",
+        "tokens": 61,
+        "correct": true,
+        "answer": "apply the channel window from the order date \u2014 45 days for direct orders, 30 days for retail partners; past-window refunds need a manager trace, no exceptions"
+      },
+      {
+        "question": "Crumbs leak past the gasket on a Model T toaster. Fix?",
+        "key": "gasket",
+        "tokens": 65,
+        "correct": true,
+        "answer": "fit the silicone gasket G-T2 along the tray rail and reseat the tray until it clicks twice"
+      },
+      {
+        "question": "Another Model K kettle is tripping the breaker \u2014 same fix as before?",
+        "key": "breaker",
+        "tokens": 120,
+        "correct": true,
+        "answer": "replace the base fuse with the 13A ceramic fuse, part F-13C, and log the batch number"
+      },
+      {
+        "question": "Model F fan stopped oscillating. What do we tell them?",
+        "key": "oscillation",
+        "tokens": 52,
+        "correct": true,
+        "answer": "tighten the clutch knob one quarter turn clockwise and clear dust from the neck gear"
+      },
+      {
+        "question": "The Model L lamp flickers on its dimmer. What kind of dimmer fixes it?",
+        "key": "dimmer",
+        "tokens": 67,
+        "correct": true,
+        "answer": "use a trailing-edge dimmer rated 60W or above; leading-edge dimmers cause the flicker"
+      },
+      {
+        "question": "Second customer today with the kettle breaker problem \u2014 the fix?",
+        "key": "breaker",
+        "tokens": 65,
+        "correct": true,
+        "answer": "replace the base fuse with the 13A ceramic fuse, part F-13C, and log the batch number"
+      },
+      {
+        "question": "Model B blender blade wobbles after ice. What part gets replaced?",
+        "key": "blade",
+        "tokens": 57,
+        "correct": true,
+        "answer": "replace the drive socket DS-B7 and check the jar base for hairline cracks before reuse"
+      },
+      {
+        "question": "Model H heater overshoots the thermostat setting. Service code?",
+        "key": "thermostat",
+        "tokens": 58,
+        "correct": true,
+        "answer": "recalibrate the thermostat offset to minus 4 in the service menu, code 4417"
+      },
+      {
+        "question": "The refund question again \u2014 direct order window, how many days?",
+        "key": "refund",
+        "tokens": 61,
+        "correct": true,
+        "answer": "apply the channel window from the order date \u2014 45 days for direct orders, 30 days for retail partners; past-window refunds need a manager trace, no exceptions"
+      },
+      {
+        "question": "Model P espresso pump loses pressure mid-shot. Fix?",
+        "key": "pump",
+        "tokens": 54,
+        "correct": true,
+        "answer": "descale the pump line with the citric solution, two cycles, then replace the inlet filter PF-2"
+      }
+    ],
+    "MEKO+LEDGER (anchors travel, entries fetched once)": [
+      {
+        "question": "A customer's Model K kettle keeps tripping the breaker. What is the fix?",
+        "key": "breaker",
+        "tokens": 140,
+        "correct": true,
+        "answer": "replace the base fuse with the 13A ceramic fuse, part F-13C, and log the batch number"
+      },
+      {
+        "question": "The kettle drops wifi after sleep \u2014 what should the customer do?",
+        "key": "wifi",
+        "tokens": 31,
+        "correct": true,
+        "answer": "hold the power button 8 seconds to force a radio reset; permanent fix ships in firmware 2"
+      },
+      {
+        "question": "How long is the refund window for a direct order versus retail?",
+        "key": "refund",
+        "tokens": 70,
+        "correct": true,
+        "answer": "apply the channel window from the order date \u2014 45 days for direct orders, 30 days for retail partners; past-window refunds need a manager trace, no exceptions"
+      },
+      {
+        "question": "Crumbs leak past the gasket on a Model T toaster. Fix?",
+        "key": "gasket",
+        "tokens": 75,
+        "correct": true,
+        "answer": "fit the silicone gasket G-T2 along the tray rail and reseat the tray until it clicks twice"
+      },
+      {
+        "question": "Another Model K kettle is tripping the breaker \u2014 same fix as before?",
+        "key": "breaker",
+        "tokens": 49,
+        "correct": true,
+        "answer": "replace the base fuse with the 13A ceramic fuse, part F-13C, and log the batch number"
+      },
+      {
+        "question": "Model F fan stopped oscillating. What do we tell them?",
+        "key": "oscillation",
+        "tokens": 61,
+        "correct": true,
+        "answer": "tighten the clutch knob one quarter turn clockwise and clear dust from the neck gear"
+      },
+      {
+        "question": "The Model L lamp flickers on its dimmer. What kind of dimmer fixes it?",
+        "key": "dimmer",
+        "tokens": 78,
+        "correct": true,
+        "answer": "use a trailing-edge dimmer rated 60W or above; leading-edge dimmers cause the flicker"
+      },
+      {
+        "question": "Second customer today with the kettle breaker problem \u2014 the fix?",
+        "key": "breaker",
+        "tokens": 28,
+        "correct": true,
+        "answer": "replace the base fuse with the 13A ceramic fuse, part F-13C, and log the batch number"
+      },
+      {
+        "question": "Model B blender blade wobbles after ice. What part gets replaced?",
+        "key": "blade",
+        "tokens": 69,
+        "correct": true,
+        "answer": "replace the drive socket DS-B7 and check the jar base for hairline cracks before reuse"
+      },
+      {
+        "question": "Model H heater overshoots the thermostat setting. Service code?",
+        "key": "thermostat",
+        "tokens": 70,
+        "correct": true,
+        "answer": "recalibrate the thermostat offset to minus 4 in the service menu, code 4417"
+      },
+      {
+        "question": "The refund question again \u2014 direct order window, how many days?",
+        "key": "refund",
+        "tokens": 28,
+        "correct": true,
+        "answer": "apply the channel window from the order date \u2014 45 days for direct orders, 30 days for retail partners; past-window refunds need a manager trace, no exceptions"
+      },
+      {
+        "question": "Model P espresso pump loses pressure mid-shot. Fix?",
+        "key": "pump",
+        "tokens": 64,
+        "correct": true,
+        "answer": "descale the pump line with the citric solution, two cycles, then replace the inlet filter PF-2"
+      }
+    ]
+  }
+}

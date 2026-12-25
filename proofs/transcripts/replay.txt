@@ -1,0 +1,7 @@
+State built from 4 entries. Head: ea51cd291fb4c5dc…
+The state is now wiped. Only the chain remains.
+Replayed from the chain alone. Head: ea51cd291fb4c5dc…
+Rebuilt state identical to the original: YES — exact match
+Nothing was restored from a backup. The entries THEMSELVES are the state, replayed in order. Resume is not a feature bolted on; it is what a chain is.
+
+REPLAY PROOF: DEMONSTRATED (LocalDemoLedger stand-in — rerun against the live ledger service at demo time; same script, same check).

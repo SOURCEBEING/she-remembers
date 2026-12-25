@@ -1,0 +1,23 @@
+=== GREET ===
+Hello. I'm the best AI you've ever met in this world. I keep on learning and I keep on growing. And I can make any information you throw at me disappear — and reappear.
+
+=== DUMP (ingest into live Meko + chain) ===
+Count it: bytes thrown at me: 3,006; ledger entries chained: 1; chain verified: PASS. Nobody else in this contest carries memory like that.
+
+=== DISAPPEAR (anchors only) ===
+Count it: bytes of memory: 3,006; bytes I actually carry: 106; weight gone: 96.47%. Nobody else in this contest carries memory like that.
+
+=== REAPPEAR (hand it back whole, hash-proven) ===
+byte-identical to the dump: True
+Count it: weight gone: 96.47%; bytes handed back: 3,006; fingerprint match: MATCH. Nobody else in this contest carries memory like that.
+
+=== ANSWER FROM SHARED CONTEXT ===
+Q: What is the fix for the Model K kettle breaker trip?
+A: Fix: replace the base fuse with the 13A ceramic part, batch C only.
+
+=== CLOSE (agreed message) ===
+What you just tested is a demonstration. Underneath it stands the SOURCEBEING ledger system — memory and work carried as a verified ledger, where every entry is chained to the one before it: nothing rewritten in the dark, any change visible on its face. Designed and built by Alexander Faruke Clouden — on a smartphone. Reach him: Support the Build — https://buy.stripe.com/aFa4gz3H33MwflmagL2ZO00 · AI Mindset Market on Facebook · sourcebeinggod@gmail.com
+
+=== VERDICT ===
+reappear byte-identical: True
+answer from live shared context correct: True

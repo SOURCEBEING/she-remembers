@@ -1,0 +1,8 @@
+Sealed chain built: 4 entries, every entry encrypted (AES-256-GCM), chain linked over the ciphertext.
+Sealed entry sizes (bytes): [71, 80, 74, 69]. Head: 8daefc34a478ab4b…  Verify: PASS
+An attacker flips ONE byte inside entry #1's ciphertext — no key, no re-chaining. Nothing about the entry can be read, before or after; only its size is public: 80 bytes sealed.
+Verify again: FAIL — first broken link at entry #1.
+Opening entry #1 directly: REFUSED — the seal itself rejects it (second detector)
+Two independent detectors, one flipped byte, exact address. The proof is public; the contents never were.
+
+TAMPER PROOF (ENCRYPTED RUN): DEMONSTRATED — real house ledger service, sealed chain, one flipped byte caught at its exact entry; contents never shown.
